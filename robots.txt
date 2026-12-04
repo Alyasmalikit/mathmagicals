@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mathmagicals.netlify.app/sitemap.xml

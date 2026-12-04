@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Statistics Calculator with Steps (Free) | OpenMath Solver</title><meta name="description" content="Free statistics calculator: mean, median, mode, range, variance and standard deviation with the working shown."><meta property="og:title" content="Statistics Calculator with Steps (Free) | OpenMath Solver"><meta property="og:description" content="Free statistics calculator: mean, median, mode, range, variance and standard deviation with the working shown."><meta property="og:type" content="website"><link rel="canonical" href="https://mathmagicals.netlify.app/statistics-calculator.html">
+<style>
+:root{--bg:#f5f6fb;--card:#fff;--ink:#1c2333;--mut:#5d6a7c;--acc:#4f46e5;--acc2:#e6e8ff;--bd:#e1e5ee;--ok:#0f9d6b;--bad:#d64545;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1020;--card:#141b2f;--ink:#e8ecf6;--mut:#98a4ba;--acc:#8c94ff;--acc2:#232a55;--bd:#252e47}}
+:root[data-theme="dark"]{--bg:#0b1020;--card:#141b2f;--ink:#e8ecf6;--mut:#98a4ba;--acc:#8c94ff;--acc2:#232a55;--bd:#252e47}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+header{display:flex;align-items:center;gap:14px;padding:14px 20px;max-width:1000px;margin:auto}
+header b{font-size:19px;flex:1}header a{color:var(--mut);text-decoration:none;font-size:14px}
+button{font:inherit;cursor:pointer}.tg{background:none;border:1px solid var(--bd);color:var(--ink);border-radius:8px;padding:4px 10px}
+main{max-width:1000px;margin:auto;padding:0 20px 50px}
+h1{font-size:clamp(28px,5vw,44px);text-align:center;margin:18px 0 6px;line-height:1.15}
+.sub{text-align:center;color:var(--mut);margin:0 auto 22px;max-width:560px}
+.box,.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:16px}
+.row{display:flex;gap:10px}textarea,input{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--bd);border-radius:10px;padding:10px 12px;width:100%}
+textarea{resize:vertical;min-height:62px}.go{background:var(--acc);color:#fff;border:0;border-radius:10px;padding:0 20px;font-weight:600;min-width:92px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.chip{background:var(--acc2);color:var(--ink);border:0;border-radius:99px;padding:5px 12px;font-size:13px}
+h2{margin:36px 0 12px;font-size:22px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.tile{text-align:left;background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px 14px;color:var(--ink)}.tile b{display:block}.tile span{font-size:13px;color:var(--mut)}
+.tile:hover,.chip:hover{border-color:var(--acc)}
+#out .card{margin-top:16px}#out h3{margin:0 0 8px}#out ol{margin:0;padding-left:22px}#out li{margin:5px 0}
+.ans{margin-top:12px;background:var(--acc2);border-radius:10px;padding:10px 14px;font-weight:600;font-size:18px;overflow-wrap:anywhere}
+.note{color:var(--mut);font-size:13px;margin:10px 0 0}.err{color:var(--bad)}
+canvas{width:100%;height:340px;background:var(--card);border:1px solid var(--bd);border-radius:14px;margin-top:12px;display:block}
+.q{display:flex;gap:10px;align-items:center;margin:8px 0;flex-wrap:wrap}.q span.t{flex:1 1 260px}.q input{width:120px}.ok{color:var(--ok);font-weight:600}.bad{color:var(--bad);font-weight:600}
+select{font:inherit;background:var(--bg);color:var(--ink);border:1px solid var(--bd);border-radius:10px;padding:8px}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}.feat .card b{display:block;margin-bottom:4px}
+footer{text-align:center;color:var(--mut);font-size:13px;padding:10px 20px 30px;max-width:760px;margin:auto}
+
+.badge{display:block;width:max-content;max-width:100%;margin:24px auto 0;background:var(--acc2);color:var(--ink);border-radius:99px;padding:5px 14px;font-size:13px;font-weight:600}
+.hero{font-size:clamp(30px,6vw,52px)!important;letter-spacing:-.02em;background:linear-gradient(90deg,var(--acc),#e0457b);-webkit-background-clip:text;background-clip:text;color:transparent;margin:14px 0 8px!important}
+main{background:radial-gradient(520px 260px at 10% -40px,var(--acc2),transparent),radial-gradient(460px 240px at 95% 0,rgba(224,69,123,.14),transparent)}
+.box{border-radius:22px;box-shadow:0 14px 44px rgba(79,70,229,.14)}textarea{font-size:18px;min-height:74px}
+.go{background:linear-gradient(135deg,var(--acc),#e0457b);transition:transform .15s}.go:hover{transform:translateY(-1px)}
+.kp{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}.kp button{background:var(--bg);color:var(--ink);border:1px solid var(--bd);border-radius:8px;padding:5px 10px;min-width:36px}.kp button:hover{border-color:var(--acc);background:var(--acc2)}
+.up{background:var(--acc2);border-radius:99px;padding:6px 14px;font-size:14px;font-weight:600;cursor:pointer;display:inline-block}
+.tile{transition:transform .15s,box-shadow .15s}.tile:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(79,70,229,.15)}.tile i{font-style:normal;font-size:22px;display:block;margin-bottom:2px}
+h2{position:relative;padding-bottom:8px}h2::after{content:"";position:absolute;left:0;bottom:0;width:46px;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--acc),#e0457b)}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}.how .card b{display:block;font-size:17px;margin-bottom:4px}.how .n{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--acc),#e0457b);color:#fff;font-weight:700;display:grid;place-items:center;margin-bottom:8px}
+details{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px 16px;margin:8px 0}summary{cursor:pointer;font-weight:600}details p{margin:8px 0 0;color:var(--mut)}
+
+.app{display:grid;grid-template-columns:270px 1fr;min-height:100vh}
+.side{background:var(--card);border-right:1px solid var(--bd);padding:16px 14px;position:sticky;top:0;height:100vh;overflow:auto}
+.side .logo{font-weight:800;font-size:19px;display:block;margin:2px 6px 14px;color:var(--ink);text-decoration:none}
+.side a.nl{display:block;padding:8px 10px;border-radius:9px;color:var(--ink);text-decoration:none;font-size:15px}
+.side a.nl:hover,.side a.nl.on{background:var(--acc2)}.side h4{margin:16px 10px 6px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
+.side .tg{margin:14px 6px 0;width:calc(100% - 12px)}
+#nv{display:none}.burger{display:none;position:fixed;top:calc(10px + env(safe-area-inset-top,0px));left:10px;z-index:30;background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:6px 12px;cursor:pointer;font-weight:700}
+.content{min-width:0}.lead{color:var(--mut);max-width:680px;margin:0 auto 20px;text-align:center}
+.ad{min-height:90px;margin:18px 0;text-align:center}.ad:empty{display:none}
+article.seo{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:6px 22px 18px;margin-top:22px}article.seo h2{font-size:21px}article.seo p,article.seo li{color:var(--ink)}
+.crumb{font-size:13px;color:var(--mut);margin:16px 0 0}.crumb a{color:var(--acc)}.rel{display:flex;flex-wrap:wrap;gap:8px}.rel a{background:var(--acc2);color:var(--ink);text-decoration:none;border-radius:99px;padding:6px 14px;font-size:14px}
+footer a,footer a:visited{color:var(--acc);text-decoration:underline}
+.tilea{display:block;text-decoration:none}.legal{max-width:760px;margin:30px auto;padding:0 20px}.legal h1{background:none;color:var(--ink);-webkit-text-fill-color:var(--ink);font-size:30px;text-align:left}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}@keyframes pop{0%{transform:scale(.92);opacity:0}60%{transform:scale(1.03)}100%{transform:none;opacity:1}}@keyframes flt{from{transform:translateY(0) rotate(0deg)}to{transform:translateY(-560px) rotate(360deg)}}
+#out li{animation:rise .4s both}#out li:nth-child(1){animation-delay:0.11s}#out li:nth-child(2){animation-delay:0.22s}#out li:nth-child(3){animation-delay:0.33s}#out li:nth-child(4){animation-delay:0.44s}#out li:nth-child(5){animation-delay:0.55s}#out li:nth-child(6){animation-delay:0.66s}#out li:nth-child(7){animation-delay:0.77s}#out li:nth-child(8){animation-delay:0.88s}#out li:nth-child(9){animation-delay:0.99s}#out li:nth-child(10){animation-delay:1.10s}#out li:nth-child(11){animation-delay:1.21s}#out li:nth-child(12){animation-delay:1.32s}#out li:nth-child(13){animation-delay:1.43s}#out li:nth-child(14){animation-delay:1.54s}#out li:nth-child(15){animation-delay:1.65s}.ans{animation:pop .55s .15s both}
+main{position:relative}main>*{position:relative;z-index:1}.floaters{position:absolute!important;left:0;right:0;top:0;height:520px;overflow:hidden;pointer-events:none;z-index:0!important}.floaters span{position:absolute;top:520px;opacity:.13;color:var(--acc);font-weight:700;animation:flt linear infinite}
+.daily{border:2px solid var(--acc2);background:linear-gradient(135deg,var(--card),var(--acc2));margin-top:18px}.daily .row{max-width:420px}
+.bdg2{margin:12px 6px 0;padding:9px 10px;border-radius:10px;background:var(--acc2);font-size:12.5px;font-weight:600;line-height:1.35}.bdg2:empty{display:none}
+.go:hover{box-shadow:0 0 0 4px var(--acc2)}.tile:active,.go:active{transform:scale(.97)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media(max-width:860px){.app{display:block}.burger{display:block}.side{position:fixed;left:-290px;top:0;width:270px;z-index:25;transition:left .2s}#nv:checked~.app .side{left:0}main{padding-top:44px}}
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "When do I use the sample standard deviation?", "acceptedAnswer": {"@type": "Answer", "text": "Use it when your numbers are only a sample of a larger group. Use the population version when you have every value."}}, {"@type": "Question", "name": "Can I paste numbers from a spreadsheet?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Commas, spaces or new lines all work."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Statistics Calculator", "description": "Free statistics calculator: mean, median, mode, range, variance and standard deviation with the working shown.", "applicationCategory": "EducationalApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script></head><body>
+<input type="checkbox" id="nv"><label class="burger" for="nv">☰ Menu</label>
+<div class="app"><nav class="side" aria-label="Main"><a class="logo" href="index.html">🧮 OpenMath Solver</a><a class="nl" href="index.html">🏠 Home</a><h4><a href="algebra-calculators.html" style="color:inherit;text-decoration:none">Algebra ›</a></h4><a class="nl" href="solve-for-x-calculator.html">✖️ Solve for X Calculator</a><a class="nl" href="quadratic-equation-solver.html">📐 Quadratic Equation Solver</a><a class="nl" href="system-of-equations-solver.html">🔗 System of Equations Solver</a><a class="nl" href="inequality-solver.html">⚖️ Inequality Solver</a><a class="nl" href="factoring-calculator.html">🧩 Factoring Calculator</a><a class="nl" href="check-my-work.html">✅ Check My Work</a><h4><a href="precalculus-calculators.html" style="color:inherit;text-decoration:none">Precalculus ›</a></h4><a class="nl" href="polynomial-roots-calculator.html">🌱 Polynomial Roots Calculator</a><a class="nl" href="sequences-series-calculator.html">🔢 Sequences &amp; Series Calculator</a><h4><a href="trigonometry-calculators.html" style="color:inherit;text-decoration:none">Trigonometry ›</a></h4><a class="nl" href="triangle-solver.html">📐 Triangle Solver</a><a class="nl" href="unit-circle-calculator.html">⭕ Unit Circle Calculator</a><h4><a href="calculus-calculators.html" style="color:inherit;text-decoration:none">Calculus ›</a></h4><a class="nl" href="derivative-calculator.html">∂ Derivative Calculator</a><a class="nl" href="integral-calculator.html">∫ Integral Calculator</a><a class="nl" href="limit-calculator.html">♾️ Limit Calculator</a><a class="nl" href="newtons-method-calculator.html">🎯 Newton&#x27;s Method Calculator</a><a class="nl" href="numerical-integration-calculator.html">∑ Numerical Integration Calculator</a><h4><a href="linear-algebra-calculators.html" style="color:inherit;text-decoration:none">Linear algebra ›</a></h4><a class="nl" href="matrix-calculator.html">▦ Matrix Calculator</a><h4><a href="statistics-calculators.html" style="color:inherit;text-decoration:none">Statistics &amp; probability ›</a></h4><a class="nl on" href="statistics-calculator.html">📊 Statistics Calculator</a><a class="nl" href="regression-calculator.html">📈 Linear Regression Calculator</a><a class="nl" href="normal-distribution-calculator.html">🔔 Normal Distribution Calculator</a><a class="nl" href="binomial-probability-calculator.html">🎲 Binomial Probability Calculator</a><h4><a href="general-math-calculators.html" style="color:inherit;text-decoration:none">General math ›</a></h4><a class="nl" href="fraction-calculator.html">🍰 Fraction Calculator</a><a class="nl" href="percentage-calculator.html">％ Percentage Calculator</a><a class="nl" href="gcd-lcm-calculator.html">🔁 GCD &amp; LCM Calculator</a><a class="nl" href="prime-factorization-calculator.html">🧮 Prime Factorization Calculator</a><a class="nl" href="loan-compound-interest-calculator.html">🏦 Loan &amp; Compound Interest Calculator</a><h4><a href="graphing-calculators.html" style="color:inherit;text-decoration:none">Graphing ›</a></h4><a class="nl" href="function-table-intersections.html">📊 Function Table &amp; Intersection Calculator</a><h4>Tools</h4><a class="nl" href="index.html#graph">📈 Graphing calculator</a><a class="nl" href="index.html#practice">📝 Practice quizzes</a><h4>Info</h4><a class="nl" href="about.html">About</a><a class="nl" href="contact.html">Contact</a><a class="nl" href="privacy.html">Privacy Policy</a><a class="nl" href="terms.html">Terms of Use</a><div class="bdg2" id="bdg"></div><div class="ad"><!-- ADSENSE: paste a sidebar ad unit here --></div><button class="tg" id="th" type="button" aria-label="Toggle theme">◐ Theme</button></nav><div class="content"><main><div class="crumb"><a href="index.html">Home</a> › Statistics Calculator</div><h1 class="hero">Statistics Calculator – Mean, Median, Mode &amp; Standard Deviation</h1><p class="lead">Type ‘stats’ followed by your numbers and get every summary measure.</p>
+<div class="box"><div class="row"><textarea id="in" placeholder="stats 2, 4, 4, 5, 7, 9"></textarea><button class="go" id="go">Solve</button></div>
+<div class="kp" id="kp"></div><div class="chips" id="ex"></div>
+<div class="row" style="margin-top:12px;align-items:center;flex-wrap:wrap"><label class="up">📷 Upload a photo of the problem<input type="file" id="img" accept="image/*" hidden></label><span class="note" id="ocr" style="margin:0"></span></div><div class="chips" id="rc"></div></div>
+<div id="tiles" hidden></div><div id="out" aria-live="polite"></div><div class="ad"><!-- ADSENSE: paste your ad unit here (below the solver) --></div>
+<article class="seo"><h2>How Statistics Calculator works</h2><p>Descriptive statistics summarise a list of numbers. The mean is the average, the median is the middle value, and the mode is the most common one. The range shows the spread from smallest to largest, while variance and standard deviation measure how far values sit from the mean. The calculator gives both the population and the sample versions.</p>
+<div class="ad"><!-- ADSENSE: in-article ad here --></div><h2>Worked example: 2, 4, 4, 5, 7, 9</h2><ol><li>Sum = 31 and n = 6, so the mean = 31/6 ≈ 5.167.</li><li>Sorted data: the two middle values are 4 and 5, so the median = 4.5.</li><li>The mode is 4, because it appears twice.</li><li>Sample standard deviation ≈ 2.483.</li></ol>
+<h2>Frequently asked questions</h2><details><summary>When do I use the sample standard deviation?</summary><p>Use it when your numbers are only a sample of a larger group. Use the population version when you have every value.</p></details><details><summary>Can I paste numbers from a spreadsheet?</summary><p>Yes. Commas, spaces or new lines all work.</p></details>
+<h2>Related calculators</h2><div class="rel"><a href="fraction-calculator.html">Fraction Calculator</a><a href="integral-calculator.html">Integral Calculator</a><a href="solve-for-x-calculator.html">Solve for X Calculator</a></div><p class="note">Last updated: November 2026</p></article>
+<div class="ad"><!-- ADSENSE: paste your ad unit here (below article) --></div><h2 id="graph">Graphing calculator</h2>
+<div class="box"><div class="row"><input id="gin" value="x^2; sin(x)" aria-label="Functions to plot"><button class="go" id="gp">Plot</button></div>
+<p class="note">Separate functions with “;”. Use the buttons to zoom.</p>
+<div class="chips"><button class="chip" data-z="0.5">Zoom in</button><button class="chip" data-z="2">Zoom out</button><button class="chip" data-z="0">Reset</button></div><canvas id="cv"></canvas></div>
+<div class="ad"><!-- ADSENSE: paste your ad unit here (mid page) --></div>
+<h2 id="practice">Practice quiz</h2>
+<div class="box"><div class="row"><select id="tp"><option value="linear">Linear equations</option><option value="quad">Quadratic equations</option><option value="deriv">Derivatives</option><option value="arith">Arithmetic</option></select><button class="go" id="nq">New quiz</button></div><div id="qs"></div></div></main><footer>Free tool for learning – always double-check important results. <a href="privacy.html">Privacy</a> • <a href="terms.html">Terms</a> • <a href="contact.html">Contact</a><div id="diag" class="note"></div></footer></div></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/12.4.2/math.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/nerdamer/1.1.13/nerdamer.core.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/nerdamer/1.1.13/Algebra.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/nerdamer/1.1.13/Calculus.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/nerdamer/1.1.13/Solve.js"></script>
+<script>
+
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const nz=v=>Math.abs(v)<1e-9?0:v;
+const num=v=>{v=nz(v);return Number.isInteger(v)?String(v):String(+v.toFixed(6))};
+const frac=v=>{v=nz(v);if(Number.isInteger(v))return String(v);for(let d=2;d<=60;d++){const n=v*d;if(Math.abs(n-Math.round(n))<1e-9)return Math.round(n)+'/'+d}return null};
+const val=v=>{const f=frac(v);return f&&f.includes('/')?f+' ≈ '+num(v):num(v)};
+const pretty=s=>esc(String(s).replace(/\*\*/g,'^').replace(/sqrt\(/g,'√(').replace(/\bpi\b/g,'π').replace(/\^2(?!\d)/g,'²').replace(/\^3(?!\d)/g,'³').replace(/ \* /g,' · '));
+const norm=s=>s.replace(/[×·]/g,'*').replace(/÷/g,'/').replace(/[−–]/g,'-').replace(/π/g,'pi').replace(/√/g,'sqrt').replace(/²/g,'^2').replace(/³/g,'^3').replace(/\bln\(/g,'log(').replace(/(\d)([a-df-zA-DF-Z(])/g,'$1*$2').replace(/\)(?=[a-zA-Z0-9(])/g,')*').replace(/\s+/g,' ').trim();
+const CONST=['pi','e','i','tau','Infinity'];
+const vars=e=>{const s=new Set();math.parse(e).traverse(n=>{if(n.isSymbolNode&&!CONST.includes(n.name)&&typeof math[n.name]!=='function')s.add(n.name)});return[...s]};
+const mk=(e,v)=>{const c=math.parse(e).compile();return x=>{try{const r=c.evaluate({[v]:x});return typeof r==='number'?r:NaN}catch(_){return NaN}}};
+function poly(f,D=5){const n=D+1,A=[],b=[];for(let i=0;i<n;i++){A.push(Array.from({length:n},(_,j)=>i**j));b.push(f(i))}
+ if(b.some(v=>!isFinite(v)))return null;
+ for(let i=0;i<n;i++){let p=i;for(let r=i+1;r<n;r++)if(Math.abs(A[r][i])>Math.abs(A[p][i]))p=r;[A[i],A[p]]=[A[p],A[i]];[b[i],b[p]]=[b[p],b[i]];
+  for(let r=i+1;r<n;r++){const k=A[r][i]/A[i][i];for(let c=i;c<n;c++)A[r][c]-=k*A[i][c];b[r]-=k*b[i]}}
+ const co=Array(n).fill(0);for(let i=n-1;i>=0;i--){let s=b[i];for(let j=i+1;j<n;j++)s-=A[i][j]*co[j];co[i]=s/A[i][i]}
+ const g=x=>co.reduce((s,c,k)=>s+c*x**k,0);
+ for(const x of[-1.5,2.7,-3.3,6.1]){const a=f(x);if(!isFinite(a)||Math.abs(a-g(x))>1e-6*(1+Math.abs(a)))return null}
+ const r=co.map(c=>{const k=Math.round(c*1e6)/1e6;return Math.abs(k-Math.round(k))<1e-6?Math.round(k):k});
+ while(r.length>1&&r[r.length-1]===0)r.pop();return r}
+function pstr(co,v){let s='';for(let k=co.length-1;k>=0;k--){const c=co[k];if(!c&&co.length>1)continue;const a=Math.abs(c);let t=(k===0||a!==1)?num(a):'';if(k>0)t+=v+(k>1?'^'+k:'');s+=(s?(c<0?' - ':' + '):(c<0?'-':''))+t}return s||'0'}
+function roots(f,lo=-50,hi=50){const o=[],st=0.02;let px=lo,pv=f(px);for(let x=lo+st;x<=hi;x+=st){const v=f(x);if(isFinite(pv)&&isFinite(v)){if(v===0)o.push(x);else if(pv*v<0){let a=px,b=x;for(let k=0;k<60;k++){const m=(a+b)/2;if(f(a)*f(m)<=0)b=m;else a=m}const r=(a+b)/2;if(Math.abs(f(r))<1e-3)o.push(r)}}px=x;pv=v}
+ const u=[];o.sort((a,b)=>a-b).forEach(r=>{if(!u.length||Math.abs(r-u[u.length-1])>1e-4)u.push(r)});return u.slice(0,10).map(nz)}
+function show(title,steps,ans,note){$('#out').innerHTML=`<div class="card"><h3>${pretty(title)}</h3>${steps.length?`<ol>${steps.map(s=>`<li>${pretty(s)}</li>`).join('')}</ol>`:''}${ans?`<div class="ans">${ans}</div>`:''}${note?`<p class="note">${note}</p>`:''}</div>`;$('#out').scrollIntoView({block:'nearest',behavior:'smooth'})}
+const cas=(l,r,v)=>{if(typeof nerdamer==='undefined'||!nerdamer.solve)return null;try{return nerdamer.solve(`(${math.parse(l).toString()})-(${math.parse(r).toString()})`,v).toString().replace(/^\[|\]$/g,'').split(',').filter(Boolean)}catch(_){return null}};
+function solveEq(s){const[l,r]=s.split('=');if(!(l||'').trim()||!(r||'').trim())throw new Error(`I need something on both sides of “=”. I read the left side as “${l}” and the right side as “${r}”.`);let vs;try{vs=vars(`(${l})-(${r})`)}catch(e){throw new Error(`could not read “(${l})-(${r})” – ${e.message}`)}const steps=[`Start with: ${l.trim()} = ${r.trim()}`];
+ if(!vs.length){const a=math.evaluate(l),b=math.evaluate(r);return show(s,steps,Math.abs(a-b)<1e-9?'True – both sides are equal':'False – the sides differ')}
+ const v=vs[0],f=mk(`(${l})-(${r})`,v),co=poly(f),chk=x=>{const A=mk(l,v)(x),B=mk(r,v)(x);return `Check by putting ${v} = ${num(x)} back into the original equation: left side = ${num(A)}, right side = ${num(B)} ${Math.abs(A-B)<1e-9?'✓':'✗'}`};
+ if(co&&co.length===1)return show(s,steps,co[0]===0?'Infinitely many solutions (always true)':'No solution');
+ if(co&&co.length===2){const[b,a]=co;steps.push(`Move everything to one side and combine like terms: ${pstr(co,v)} = 0`);
+  if(b)steps.push(`Move the constant: ${num(a)}${v} = ${num(-b)}`);if(a!==1)steps.push(`Divide both sides by ${num(a)}: ${v} = ${val(-b/a)}`);
+  steps.push(chk(-b/a));return show(s,steps,`${v} = ${val(-b/a)}`)}
+ if(co&&co.length===3){const[c,b,a]=co,D=b*b-4*a*c;steps.push(`Write in standard form ax² + bx + c = 0: ${pstr(co,v)} = 0, so a = ${num(a)}, b = ${num(b)}, c = ${num(c)}`);
+  steps.push(`Discriminant D = b² − 4ac = (${num(b)})² − 4(${num(a)})(${num(c)}) = ${num(D)}`);
+  if(D>0){const s1=(-b+Math.sqrt(D))/(2*a),s2=(-b-Math.sqrt(D))/(2*a);steps.push(`D > 0, so there are two real solutions: ${v} = (−b ± √D) / 2a = (${num(-b)} ± √${num(D)}) / ${num(2*a)}`);
+   if(Number.isInteger(s1)&&Number.isInteger(s2))steps.push(`Both roots are whole numbers, so it factors: ${num(a)===1?'':num(a)}(${v} ${s1>0?'-':'+'} ${Math.abs(s1)})(${v} ${s2>0?'-':'+'} ${Math.abs(s2)}) = 0`);
+   steps.push(chk(s1),chk(s2));return show(s,steps,`${v} = ${val(s1)}  or  ${v} = ${val(s2)}`)}
+  if(D===0){const s1=-b/(2*a);steps.push('D = 0, so there is exactly one (repeated) solution: '+v+' = −b / 2a',chk(s1));return show(s,steps,`${v} = ${val(s1)}`)}
+  const re=-b/(2*a),im=Math.sqrt(-D)/(2*Math.abs(a));steps.push('D < 0, so there are no real solutions – the solutions are complex conjugates.');return show(s,steps,`${v} = ${num(re)} ± ${num(im)}i`)}
+ steps.push(co?`This is a degree-${co.length-1} polynomial equation.`:'This equation is solved symbolically and numerically.');
+ const ex=cas(l,r,v),nr=roots(f);const parts=[];if(ex&&ex.length)parts.push(`Exact: ${ex.map(x=>`${v} = ${x}`).join(', ')}`);
+ if(nr.length)parts.push(`Real solutions (approx.): ${nr.map(x=>`${v} = ${num(x)}`).join(', ')}`);
+ show(s,steps,pretty(parts.join('  |  '))||'No real solutions found between −50 and 50',null)}
+function deriv(e,v){const n=math.parse(e),steps=[`Differentiate with respect to ${v}.`];
+ const d=x=>{try{return math.simplify(math.derivative(String(x),v)).toString()}catch(_){return'?'}};
+ const isC=x=>!x.filter(m=>m.isSymbolNode&&m.name===v).length;
+ const T={sin:'cos(u)',cos:'-sin(u)',tan:'sec(u)^2',exp:'exp(u)',log:'1/u',sqrt:'1/(2 * sqrt(u))',asin:'1/sqrt(1-u^2)',atan:'1/(1+u^2)'};
+ const walk=x=>{if(steps.length>14)return;while(x.isParenthesisNode)x=x.content;if(isC(x)||x.isSymbolNode)return;const t=x.toString();
+  if(x.isOperatorNode){const[a,b]=x.args,op=x.op;
+   if((op==='+'||op==='-')&&x.args.length===2){steps.push(`Sum/difference rule on ${t}: differentiate each term separately.`);walk(a);walk(b);return}
+   if(op==='-'&&x.args.length===1){walk(a);return}
+   if(op==='*'){if(isC(a)){steps.push(`Constant multiple rule: keep ${a}, differentiate ${b}.`);walk(b);return}if(isC(b)){steps.push(`Constant multiple rule: keep ${b}, differentiate ${a}.`);walk(a);return}
+    steps.push(`Product rule on ${t}: (u·v)′ = u′v + uv′ with u = ${a}, v = ${b}, u′ = ${d(a)}, v′ = ${d(b)}.`);return}
+   if(op==='/'){if(isC(b)){steps.push(`Constant divisor: differentiate ${a} and divide by ${b}.`);walk(a);return}steps.push(`Quotient rule on ${t}: (u/v)′ = (u′v − uv′) / v² with u = ${a}, v = ${b}, u′ = ${d(a)}, v′ = ${d(b)}.`);return}
+   if(op==='^'){if(a.isSymbolNode&&a.name===v&&isC(b)){steps.push(`Power rule: d/d${v} ${v}^n = n·${v}^(n−1) with n = ${b}, giving ${d(t)}.`);return}
+    if(isC(b)){steps.push(`Chain + power rule on ${t}: n·u^(n−1)·u′ with u = ${a}, n = ${b}, u′ = ${d(a)}.`);return}
+    steps.push(`The variable is in the exponent, so use the rule d/d${v} a^u = a^u·ln(a)·u′ (or logarithmic differentiation).`);return}}
+  if(x.isFunctionNode){const nm=x.fn.name;steps.push(`Chain rule on ${t}: d/d${v} ${nm}(u) = ${T[nm]||"f′(u)"} · u′ with u = ${x.args[0]}, u′ = ${d(x.args[0])}.`)}};
+ walk(n);let res=d(e);if(res==='?'&&typeof nerdamer!=='undefined'){try{res=nerdamer.diff(math.parse(e).toString(),v).toString()}catch(_){}}
+ steps.push(`Combine and simplify.`);show(`d/d${v} of ${e}`,steps,`d/d${v} = ${pretty(res)}`)}
+function integ(e,v,lo,hi){const f=mk(e,v),co=poly(f,6),steps=[],def=lo!==undefined;let F=null;
+ if(co){const t=(c,k)=>{const q=frac(c/(k+1))||num(c/(k+1));const cc=q.includes('/')?`(${q})`:q;return(q==='1'?'':q==='-1'?'-':cc)+v+(k>0?'^'+(k+1):'')};
+  const terms=[];co.forEach((c,k)=>{if(!c)return;steps.push(`Power rule: ∫ ${num(c)}${k?v+(k>1?'^'+k:''):''} d${v} = ${t(c,k)}`);terms.push(t(c,k))});
+  F=x=>co.reduce((s,c,k)=>s+c/(k+1)*x**(k+1),0);steps.push(`Add the pieces: F(${v}) = ${terms.join(' + ').replace(/\+ -/g,'- ')}${def?'':' + C'}`)}
+ if(def){const a=math.evaluate(lo),b=math.evaluate(hi);let r;if(F){r=F(b)-F(a);steps.push(`Evaluate F(${hi}) − F(${lo}) = ${num(F(b))} − ${num(F(a))}`)}
+  else{const n=2000,h=(b-a)/n;let s=f(a)+f(b);for(let i=1;i<n;i++)s+=f(a+i*h)*(i%2?4:2);r=s*h/3;steps.push('No simple antiderivative used – evaluated numerically (Simpson’s rule).')}
+  return show(`∫ ${e} d${v} from ${lo} to ${hi}`,steps,`= ${val(r)}`)}
+ if(F)return show(`∫ ${e} d${v}`,steps,`= ${pretty(steps[steps.length-1].replace(/^Add the pieces: F\(.\) = /,''))}`);
+ let res;try{res=nerdamer.integrate(math.parse(e).toString(),v).toString()}catch(_){}
+ show(`∫ ${e} d${v}`,['Solved with symbolic integration (no step breakdown for this form).'],res?`= ${pretty(res)} + C`:'Could not find a closed-form antiderivative.')}
+function other(s){const vs=vars(s);
+ if(!vs.length){let r=math.evaluate(s);let t=typeof r==='number'?val(r):math.format(r,{precision:12});const st=['Follow the order of operations (brackets, powers, × ÷, + −).'];
+ if(typeof r==='number'&&/^[\d\s+\-*/().]+$/.test(s)&&s.includes('/')){try{const q=math.evaluate(s.replace(/\d+(\.\d+)?/g,m=>`fraction(${m})`)),fs=math.format(q);if(fs.includes('/')){const w=Math.trunc(r);st.push(`Using exact fractions the result is ${fs}.`);if(Math.abs(w)>=1)st.push(`As a mixed number: ${w} and ${math.format(math.abs(math.subtract(q,math.fraction(w))))}.`);t=`${fs} ≈ ${num(r)}`}}catch(_){}}
+ return show(s,st,esc(t))}
+ const steps=[];let simp=math.simplify(s).toString(),out=[`Simplified: ${simp}`];
+ if(typeof nerdamer!=='undefined'){const p=math.parse(s).toString();for(const[k,l]of[['expand','Expanded'],['factor','Factored']])try{const x=nerdamer(`${k}(${p})`).toString();if(x&&x!==simp&&!out.some(o=>o.endsWith(x)))out.push(`${l}: ${x}`)}catch(_){}}
+ show(s,steps,pretty(out.join('   |   ')))}
+const lt=(c,vs)=>{let s='';c.forEach((a,j)=>{a=+a.toFixed(6);if(!a)return;s+=(s?(a<0?' - ':' + '):(a<0?'-':''))+(Math.abs(a)===1?'':num(Math.abs(a)))+vs[j]});return s||'0'};
+function systemEq(parts){const eqs=parts.map(p=>p.split('=').map(t=>t.trim())),all=eqs.map(([l,r])=>`(${l})-(${r})`),vs=[...new Set(all.flatMap(vars))].sort(),n=vs.length;
+ if(n<2||n>3||n!==eqs.length)throw new Error(`I need as many equations as unknowns (2 or 3). Found ${eqs.length} equations and ${n} unknowns.`);
+ const F=all.map(e=>{const c=math.parse(e).compile();return p=>c.evaluate(p)}),z=Object.fromEntries(vs.map(v=>[v,0])),A=[],B=[];
+ F.forEach(f=>{const c0=f(z);A.push(vs.map(v=>f({...z,[v]:1})-c0));B.push(-c0)});
+ F.forEach((f,i)=>{const p=Object.fromEntries(vs.map((v,j)=>[v,j+2.5]));if(Math.abs(f(p)-(A[i].reduce((s,a,j)=>s+a*p[vs[j]],0)-B[i]))>1e-6)throw new Error('Only linear systems are supported here.')});
+ const steps=['Write each equation in standard form:',...A.map((r,i)=>`${lt(r,vs)} = ${num(B[i])}`)],D=math.det(A);steps.push(`Coefficient determinant D = ${num(D)}`);
+ if(Math.abs(D)<1e-9)return show(parts.join(';  '),steps,'No single solution (the lines are parallel or the same line).');
+ const sol=vs.map((v,j)=>{const M=A.map((r,i)=>r.map((a,k)=>k===j?B[i]:a)),Dj=math.det(M);steps.push(`Cramer’s rule: replace the ${v}-column with the right-hand side, D${v} = ${num(Dj)}, so ${v} = D${v} / D = ${val(Dj/D)}`);return`${v} = ${val(Dj/D)}`});
+ show(parts.join(';  '),steps,sol.join(',  '))}
+function ineq(s0){const s=s0.replace(/≤/g,'<=').replace(/≥/g,'>='),m=s.match(/^(.+?)(<=|>=|<|>)(.+)$/);if(!m)throw new Error('Could not read the inequality');const[,l,op,r]=m,e=`(${l})-(${r})`,v=vars(e)[0]||'x',f=mk(e,v),inc=op.includes('='),gt=op[0]==='>',rs=roots(f,-300,300),co=poly(f,5),ok=y=>gt?y>0:y<0;
+ const pts=[-Infinity,...rs,Infinity],steps=[`Move everything to one side: ${co?pstr(co,v):`(${l}) − (${r})`} ${op} 0`,rs.length?`Find where the expression equals 0: ${rs.map(x=>v+' = '+num(x)).join(', ')}`:'The expression never equals 0, so its sign never changes.'],parts=[];
+ pts.slice(0,-1).forEach((a,i)=>{const b=pts[i+1],t=a===-Infinity?(b===Infinity?0:b-1):b===Infinity?a+1:(a+b)/2,y=f(t);steps.push(`Test ${v} = ${num(t)} in (${a===-Infinity?'−∞':num(a)}, ${b===Infinity?'∞':num(b)}): value ${num(y)} → ${ok(y)?'true ✓':'false ✗'}`);if(ok(y))parts.push([a,b])});
+ const out=[];parts.forEach(([a,b])=>{const L=out[out.length-1];if(L&&L[1]===a&&inc)L[1]=b;else out.push([a,b])});const sing=inc?rs.filter(x=>!out.some(([a,b])=>x>=a&&x<=b)):[];
+ const txt=out.map(([a,b])=>`${a===-Infinity||!inc?'(':'['}${a===-Infinity?'−∞':num(a)}, ${b===Infinity?'∞':num(b)}${b===Infinity||!inc?')':']'}`).concat(sing.map(x=>`{${num(x)}}`)).join(' ∪ ')||'No solution';
+ show(s0,steps,txt==='No solution'?'No solution – the inequality is never true':`${v} ∈ ${txt}`)}
+function stats(t){const a=(t.match(/-?\d*\.?\d+/g)||[]).map(Number);if(a.length<2)throw new Error('Enter at least two numbers');const n=a.length,s=[...a].sort((x,y)=>x-y),sum=a.reduce((x,y)=>x+y,0),mean=sum/n,med=n%2?s[(n-1)/2]:(s[n/2-1]+s[n/2])/2,c={};a.forEach(x=>c[x]=(c[x]||0)+1);const mx=Math.max(...Object.values(c)),mode=mx>1?Object.keys(c).filter(k=>c[k]===mx).join(', '):'none',ss=a.reduce((x,y)=>x+(y-mean)**2,0);
+ show('Statistics',[`Sorted data (${n} values): ${s.join(', ')}`,`Sum = ${num(sum)}, mean = ${num(sum)} ÷ ${n} = ${num(mean)}`,`Median (middle value) = ${num(med)}`,`Mode = ${mode}`,`Min = ${num(s[0])}, max = ${num(s[n-1])}, range = ${num(s[n-1]-s[0])}`,`Sum of squared deviations = ${num(ss)}`,`Population variance = ${num(ss/n)}, standard deviation = ${num(Math.sqrt(ss/n))}`,`Sample variance = ${num(ss/(n-1))}, standard deviation = ${num(Math.sqrt(ss/(n-1)))}`],`Mean ${num(mean)}  •  Median ${num(med)}  •  Sample std dev ${num(Math.sqrt(ss/(n-1)))}`)}
+const pf=n=>{const f=[];for(let p=2;p*p<=n;p++)while(n%p===0){f.push(p);n/=p}if(n>1)f.push(n);return f};
+const pfs=n=>{const c={};pf(n).forEach(p=>c[p]=(c[p]||0)+1);return Object.entries(c).map(([p,k])=>k>1?p+'^'+k:p).join(' × ')||String(n)};
+function nt(k,a){const ns=(a.match(/\d+/g)||[]).map(Number);if(!ns.length||ns.some(x=>x>1e12))throw new Error('Use whole numbers up to 1,000,000,000,000');
+ if(k==='pf'){const n=ns[0];return show(`Prime factors of ${n}`,['Divide by the smallest possible prime again and again until you reach 1.'],`${n} = ${pfs(n)}`)}
+ if(k==='prime'){const n=ns[0],f=pf(n);return show(`Is ${n} prime?`,['A prime has exactly two divisors: 1 and itself. Try dividing by primes up to √n.'],n>1&&f.length===1?`Yes – ${n} is prime`:`No – ${n} = ${pfs(n)}`)}
+ const steps=ns.map(n=>`${n} = ${pfs(n)}`);steps.push(k==='gcd'?'GCD = the product of the shared prime factors (lowest powers).':'LCM = the product of all prime factors (highest powers).');
+ show(`${k.toUpperCase()} of ${ns.join(', ')}`,steps,`${k.toUpperCase()} = ${k==='gcd'?math.gcd(...ns):math.lcm(...ns)}`)}
+const pct=(a,b)=>show(`${a}% of ${b}`,[`Turn the percent into a fraction: ${a}% = ${a}/100`,`Multiply: ${a}/100 × ${b}`],`= ${val(a*b/100)}`);
+function lim(e,v,to){const f=mk(e,v),t=to.trim().toLowerCase(),inf=/^\+?(inf(inity)?|∞)$/.test(t),ninf=/^-(inf(inity)?|∞)$/.test(t);let st=[],ans;
+ if(inf||ninf){const pts=(inf?[1e3,1e6,1e9]:[-1e3,-1e6,-1e9]),vs=pts.map(f);st=pts.map((p,i)=>`${v} = ${p}: ${num(vs[i])}`);const l=vs[2];ans=Math.abs(l)>1e8?(l>0?'= ∞':'= −∞'):Math.abs(l-vs[1])<1e-4*(1+Math.abs(l))?`= ${val(l)}`:'Does not settle on one value'}
+ else{const a=math.evaluate(t),hs=[1e-3,1e-5,1e-7],L=hs.map(h=>f(a-h)),Rr=hs.map(h=>f(a+h));st=hs.map((h,i)=>`${v} = ${num(a-h)} → ${num(L[i])}   |   ${v} = ${num(a+h)} → ${num(Rr[i])}`);const l=L[2],r=Rr[2];
+  ans=!isFinite(l)||!isFinite(r)?'Undefined near this point':(Math.abs(l-r)<1e-4*(1+Math.abs(l))&&Math.abs(l)<1e6)?`= ${val(Math.round(l*1e5)/1e5)}`:(Math.abs(l)>1e6&&Math.abs(r)>1e6&&l*r>0)?(l>0?'= ∞':'= −∞'):'Left and right limits differ – the limit does not exist'}
+ show(`limit of ${e} as ${v} → ${to}`,['Move very close to the point from both sides and watch the values:',...st,'If both sides head to the same number, that number is the limit.'],ans,'This is a numerical estimate – confirm with algebra for exams.')}
+function checkWork(raw){const lines=raw.replace(/^\s*check(?: my)?(?: work| answer| steps)?\s*:?\s*/i,'').split(/[;\n]+/).map(x=>norm(x)).filter(x=>x.includes('='));
+ if(lines.length<2)throw new Error('Type “check my work” first, then one equation per line (at least two lines).');
+ const sol=ln=>{const[l,r]=ln.split('='),e=`(${l})-(${r})`,v=vars(e)[0]||'x';return roots(mk(e,v),-200,200).map(x=>+x.toFixed(4))};
+ const S=lines.map(sol),same=(a,b)=>a.length===b.length&&a.every((x,i)=>Math.abs(x-b[i])<1e-3);let bad=-1;
+ const st=lines.map((ln,i)=>{if(i===0)return `Line 1: ${ln}   (starting equation – solution: ${S[0].join(', ')||'none found'})`;const ok=same(S[i-1],S[i]);if(!ok&&bad<0)bad=i;return `Line ${i+1}: ${ln}   ${ok?'✓ same solution as the line above':'✗ this line changes the solution'}`});
+ show('Check my work',st,bad<0?'Every line keeps the same solution – your working looks right ✓':`The first problem is line ${bad+1}: “${lines[bad]}”. Re-check the step from line ${bad} to line ${bad+1}.`,'Lines are compared by their solutions, so a correct but unusual step is still accepted.')}
+function run(raw){let s=norm(raw);if(!s)return;let m;hist(raw);const parts=raw.split(/[;\n]+/).map(norm).filter(Boolean);
+ try{
+  if(/^check(?: my)?(?: work| answer| steps)?\b/i.test(s))return checkWork(raw);
+  if(parts.length>1&&parts.every(p=>p.includes('=')))return systemEq(parts);
+  if(m=s.match(/^(?:stats?|statistics|mean|median|mode|average)\b\s*(.+)$/i))return stats(m[1]);
+  if(m=s.match(/^(gcd|lcm)\s+(.+)$/i))return nt(m[1].toLowerCase(),m[2]);
+  if(m=s.match(/^(?:prime factors?|factori[sz]e)(?: of)?\s+(\d+)$/i))return nt('pf',m[1]);
+  if(m=s.match(/^(?:is\s+)?(\d+)\s+(?:a\s+)?prime\??$/i))return nt('prime',m[1]);
+  if(m=s.match(/^(?:what is\s+)?(-?[\d.]+)\s*%\s*of\s*(-?[\d.]+)$/i))return pct(+m[1],+m[2]);
+  if(m=s.match(/^limit(?: of)?\s+(.+?)\s+as\s+([a-z])\s*(?:->|→|to)\s*(.+)$/i))return lim(m[1],m[2],m[3]);
+  if(/^[\d.]+\s*[a-zA-Z°]+\s+(?:to|in)\s+[a-zA-Z°]+$/.test(s))return show(s,['Convert using the unit relationship.'],esc(math.format(math.evaluate(s),{precision:8})));
+  if(m=s.match(/^d\/d([a-z])\s*(.+)$/i))return deriv(m[2],m[1]);
+  if(m=s.match(/^(?:derivative|differentiate)(?: of)?\s+(.+)$/i)){const vs=vars(m[1]);return deriv(m[1],vs[0]||'x')}
+  if(m=s.match(/^(?:integral|integrate|∫)(?: of)?\s*(.+?)(?:\s+from\s+(.+?)\s+to\s+(.+))?$/i)){let e=m[1].replace(/\s*d[a-z]$/,'');const vs=vars(e);return integ(e,vs[0]||'x',m[2],m[3])}
+  if(m=s.match(/^(?:graph|plot)\s+(.+)$/i)){$('#gin').value=m[1];plot();return $('#graph').scrollIntoView()}
+  if(m=s.match(/^factor\s+(.+)$/i)){const p=math.parse(m[1]).toString();let x;try{x=nerdamer(`factor(${p})`).toString()}catch(_){}if(!x){try{const v0=vars(m[1])[0]||'x',co=poly(mk(m[1],v0));if(co&&co.length===3){const[c,b,a]=co,D=b*b-4*a*c;if(D>=0&&Number.isInteger(Math.sqrt(D))){const r1=(-b+Math.sqrt(D))/(2*a),r2=(-b-Math.sqrt(D))/(2*a),fp=t=>`(${v0} ${t>0?'-':'+'} ${Math.abs(t)})`;if(Number.isInteger(r1)&&Number.isInteger(r2))x=(a===1?'':a)+fp(r1)+fp(r2)}}}catch(_){}}return show(`factor ${m[1]}`,[],x?`= ${pretty(x)}`:'Could not factor this expression')}
+  if(m=s.match(/^(?:simplify|expand)\s+(.+)$/i))return other(m[1]);
+  if(/(<=|>=|<|>|≤|≥)/.test(s))return ineq(s);
+  if(s.includes('='))return solveEq(s);
+  other(s)}catch(err){show(raw,[],'',`<span class="err">Sorry – I couldn’t read that. Check brackets and use * or a space for multiplication (for example 2x or 2*x). Details: ${esc(err.message||err)} &nbsp;[build v3 • text: ${esc(s)}]</span>`)}}
+const EX=['2x + 3 = 11','x^2 - 5x + 6 = 0','x^3 - 2x = 0','d/dx x^3 * sin(x)','integrate x^2 + 3x from 0 to 2','simplify (x^2 - 1)/(x - 1)','(3 + 4) * 2^3 / 4'];
+const TL=[['Solve for X','Linear and multistep equations','3x - 7 = 11'],['Quadratic equations','Roots, discriminant, formula','x^2 - 5x + 6 = 0'],['Graphing','Plot functions','graph x^3 - 3x; cos(x)'],['Factoring','Polynomials','factor x^2 - 5x + 6'],
+ ['Derivatives','Power, product, quotient, chain','d/dx (x^2 + 1)/(x - 3)'],['Integrals','Antiderivatives and areas','integrate 3x^2 + 2x from 0 to 2'],['Simplify','Expressions and fractions','simplify (x^2 - 1)/(x - 1)'],['Arithmetic','Order of operations','(3 + 4) * 2^3 / 4'],
+ ['Logarithms','Evaluate logs','log(100, 10) + ln(e^2)'],['Higher-degree roots','Cubics and beyond','x^3 - 2x = 0'],['Determinants','2×2 and larger matrices','det([[1,2],[3,4]])'],['Standard deviation','Sample spread','std([2, 4, 4, 5, 7])']];
+$('#ex').innerHTML=EX.map(x=>`<button class="chip">${esc(x)}</button>`).join('');
+TL.push(['Systems of equations','2 or 3 unknowns, with steps','x + y = 10; x - y = 2'],['Inequalities','Intervals and sign changes','x^2 - 4 > 0'],['Fractions','Add, subtract, multiply, divide','1/2 + 3/4 - 5/6'],['Limits','Numerical limit estimates','limit of sin(x)/x as x->0'],['Statistics','Mean, median, mode, spread','stats 2, 4, 4, 5, 7, 9'],['Percentages','Percent of a number','15% of 80'],['GCD & LCM','With prime factors','gcd 48 180'],['Prime factors','Factor any whole number','prime factors of 360'],['Unit converter','Length, mass, temperature…','5 km to miles'],['Matrices','Inverse, product, determinant','inv([[1,2],[3,4]])']);
+const IC={'Solve for X':'✖️','Quadratic equations':'📐','Graphing':'📈','Factoring':'🧩','Derivatives':'∂','Integrals':'∫','Simplify':'✨','Arithmetic':'➕','Logarithms':'㏒','Higher-degree roots':'🌱','Determinants':'🔢','Standard deviation':'📊','Systems of equations':'🔗','Inequalities':'⚖️','Fractions':'🍰','Limits':'♾️','Statistics':'📊','Percentages':'％','GCD & LCM':'🔁','Prime factors':'🧮','Unit converter':'📏','Matrices':'▦'};
+$('#tiles').innerHTML=TL.map(t=>`<button class="tile" data-q="${esc(t[2])}"><i>${IC[t[0]]||'🧠'}</i><b>${t[0]}</b><span>${t[1]}</span></button>`).join('');
+const go=q=>{$('#in').value=q;run(q)};
+$('#ex').onclick=e=>{if(e.target.classList.contains('chip'))go(e.target.textContent)};
+$('#tiles').onclick=e=>{const t=e.target.closest('.tile');if(t)go(t.dataset.q)};
+$('#go').onclick=()=>run($('#in').value);$('#in').onkeydown=e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();run($('#in').value)}};
+$('#th').onclick=()=>{const r=document.documentElement,d=getComputedStyle(r).getPropertyValue('--bg').trim()==='#0b1020';r.dataset.theme=d?'light':'dark';plot()};
+// graphing
+let zoom=10;
+function plot(){const cv=$('#cv'),dpr=window.devicePixelRatio||1,W=cv.clientWidth,H=cv.clientHeight;if(!W)return;cv.width=W*dpr;cv.height=H*dpr;const c=cv.getContext('2d');c.scale(dpr,dpr);
+ const cs=getComputedStyle(document.documentElement),col=n=>cs.getPropertyValue(n).trim();c.clearRect(0,0,W,H);
+ const fs=$('#gin').value.split(';').map(s=>norm(s).replace(/^(y|f\(x\))\s*=/,'')).filter(Boolean).slice(0,4);
+ const X0=-zoom*(W/H>1.4?1.4:1),X1=-X0,P=[];let ys=[];
+ const fns=fs.map(e=>{try{return mk(e,'x')}catch(_){return()=>NaN}});
+ fns.forEach(f=>{const pts=[];for(let i=0;i<=W;i+=1){const x=X0+(X1-X0)*i/W,y=f(x);pts.push([x,y]);if(isFinite(y))ys.push(y)}P.push(pts)});
+ ys.sort((a,b)=>a-b);let Y0=-zoom,Y1=zoom;if(ys.length>10){const lo=ys[Math.floor(ys.length*.03)],hi=ys[Math.floor(ys.length*.97)];Y0=Math.min(lo,-1);Y1=Math.max(hi,1);const pad=(Y1-Y0)*.1;Y0-=pad;Y1+=pad}
+ const sx=x=>(x-X0)/(X1-X0)*W,sy=y=>H-(y-Y0)/(Y1-Y0)*H;
+ const stp=r=>{const p=10**Math.floor(Math.log10(r/6)),n=r/6/p;return(n<1.5?1:n<3.5?2:n<7.5?5:10)*p};
+ c.font='11px system-ui';c.lineWidth=1;
+ for(const[A,B,hz]of[[X0,X1,0],[Y0,Y1,1]]){const s=stp(B-A);for(let v=Math.ceil(A/s)*s;v<=B;v+=s){c.strokeStyle=Math.abs(v)<s/2?col('--mut'):col('--bd');c.beginPath();if(hz){c.moveTo(0,sy(v));c.lineTo(W,sy(v))}else{c.moveTo(sx(v),0);c.lineTo(sx(v),H)}c.stroke();
+  if(Math.abs(v)>s/2){c.fillStyle=col('--mut');hz?c.fillText(+v.toFixed(4),3,sy(v)-3):c.fillText(+v.toFixed(4),sx(v)+3,Math.min(H-4,Math.max(12,sy(0)+12)))}}}
+ const cl=['#4f46e5','#e0457b','#0f9d6b','#e08a00'];P.forEach((pts,i)=>{c.strokeStyle=cl[i];c.lineWidth=2.2;c.beginPath();let on=false;pts.forEach(([x,y],k)=>{if(!isFinite(y)||Math.abs(y)>1e6){on=false;return}const px=sx(x),py=sy(y);if(on&&Math.abs(py-sy(pts[k-1][1]))<H*3)c.lineTo(px,py);else c.moveTo(px,py);on=true});c.stroke();c.fillStyle=cl[i];c.fillText('y = '+fs[i],W-150,16+i*14)})}
+$('#gp').onclick=plot;$('#gin').onkeydown=e=>{if(e.key==='Enter')plot()};
+document.querySelectorAll('[data-z]').forEach(b=>b.onclick=()=>{const z=+b.dataset.z;zoom=z?Math.min(1000,Math.max(.5,zoom*z)):10;plot()});
+addEventListener('resize',plot);
+// practice
+const R=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
+const GEN={linear(){const a=R(2,9),x=R(-9,9),b=R(-12,12);return{q:`Solve: ${pstr([b,a],'x')} = ${a*x+b}`,a:x}},
+ quad(){const p=R(-6,6),q=R(-6,6);return{q:`Solve ${pstr([p*q,-(p+q),1],'x')} = 0 (give the smaller root)`,a:Math.min(p,q)}},
+ deriv(){const a=R(2,6),n=R(2,5),b=R(-5,5);return{q:`If f(x) = ${a}x^${n}${b?(b<0?' - ':' + ')+Math.abs(b)+'x':''}, find f′(2)`,a:a*n*2**(n-1)+b}},
+ arith(){const a=R(2,20),b=R(2,9),c=R(2,9),d=R(1,30);return{q:`Compute: ${a} + ${b} × ${c} − ${d}`,a:a+b*c-d}}};
+let quiz=[];
+function newQuiz(){quiz=Array.from({length:5},()=>GEN[$('#tp').value]());$('#qs').innerHTML=quiz.map((x,i)=>`<div class="q"><span class="t">${i+1}. ${pretty(x.q)}</span><input data-i="${i}" placeholder="answer" inputmode="decimal"><span class="r"></span></div>`).join('')+'<div class="row" style="margin-top:12px"><button class="go" id="ck">Check</button><span id="sc" class="note" style="align-self:center"></span></div>';
+ $('#ck').onclick=()=>{let ok=0;document.querySelectorAll('#qs input').forEach(inp=>{const x=quiz[+inp.dataset.i],r=inp.nextElementSibling;let good=false;try{good=Math.abs(math.evaluate(inp.value)-x.a)<0.01}catch(_){}ok+=good;r.className='r '+(good?'ok':'bad');r.textContent=good?'✓':'✗ '+x.a});$('#sc').textContent=`Score: ${ok} / ${quiz.length}`}}
+$('#nq').onclick=newQuiz;$('#tp').onchange=newQuiz;
+const KP=['x','y','^','²','√(','π','(',')','+','−','×','÷','=','<','>','sin(','cos(','tan(','log(','ln(','⌫','Clear'];
+$('#kp').innerHTML=KP.map(k=>`<button type="button">${k}</button>`).join('');
+$('#kp').onclick=e=>{if(e.target.tagName!=='BUTTON')return;const k=e.target.textContent,t=$('#in');if(k==='Clear')t.value='';else if(k==='⌫')t.value=t.value.slice(0,-1);else{const a=t.selectionStart??t.value.length,b=t.selectionEnd??a;t.value=t.value.slice(0,a)+k+t.value.slice(b);t.selectionStart=t.selectionEnd=a+k.length}t.focus()};
+let H=[];try{H=JSON.parse(localStorage.getItem('omxh')||'[]')}catch(_){}
+const rcRender=()=>{$('#rc').innerHTML=H.length?'<span class="note" style="margin:0">Recent:</span>'+H.map(x=>`<button class="chip">${esc(x)}</button>`).join(''):''};
+function hist(r){r=r.trim();if(!r||r.length>120||r.includes('\n'))return;H=[r,...H.filter(x=>x!==r)].slice(0,6);try{localStorage.setItem('omxh',JSON.stringify(H))}catch(_){}rcRender()}
+$('#rc').onclick=e=>{if(e.target.classList.contains('chip'))go(e.target.textContent)};
+$('#img').onchange=async e=>{const f=e.target.files[0];if(!f)return;const st=$('#ocr');st.textContent='Reading the photo… (the first time can take a few seconds)';
+ try{if(!window.Tesseract)await new Promise((ok,no)=>{const s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/tesseract.min.js';s.onload=ok;s.onerror=no;document.head.appendChild(s)});
+  const{data:{text}}=await Tesseract.recognize(f,'eng');$('#in').value=text.split(/\n+/).map(x=>x.trim().replace(/[|]/g,'1')).filter(Boolean).join('\n');st.textContent='Check the text, fix any mistakes, then press Solve.'}
+ catch(_){st.textContent='Photo reading is not available in this preview – please type the problem. (It works once the page is on your own site.)'}e.target.value=''};
+window.addEventListener('load',()=>{plot();newQuiz();rcRender();try{const T=[['eval','3+4*2'],['2x','2x+1'],['2*x','2*x+1'],['sides','(2*x + 3 )-( 11)']],r=T.map(([n,e])=>{try{math.parse(e);return n+' ✓'}catch(x){return n+' ✗ ('+x.message+')'}});$('#diag').textContent='Engine check (build v3): math.js '+(math.version||'?')+' • '+r.join(' • ')+' • '+(typeof nerdamer==='undefined'?'nerdamer ✗':'nerdamer ✓')}catch(e){$('#diag').textContent='Engine check (build v3): '+e.message}});
+
+</script>
+<script>(function(){var L=["stats 2, 4, 4, 5, 7, 9"];document.getElementById("in").value=L[0];document.getElementById("ex").innerHTML=L.map(function(E){return '<button class="chip">'+E.replace(/&/g,"&amp;").replace(/</g,"&lt;")+'</button>'}).join("");})();</script>
+<script>
+const omxRM=matchMedia('(prefers-reduced-motion: reduce)').matches,omxq=s=>document.querySelector(s);
+const omxDk=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+function omxStreak(days){let s=0,d=new Date();if(!days.includes(omxDk(d)))d.setDate(d.getDate()-1);while(days.includes(omxDk(d))){s++;d.setDate(d.getDate()-1)}return s}
+function omxRng(seed){return function(){seed|=0;seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function omxDaily(day){const r=omxRng(day*7919+13),I=(a,b)=>a+Math.floor(r()*(b-a+1)),k=day%4,sg=n=>n<0?'−':'+';
+ if(k===0){const a=I(2,9),x=I(-9,9),b=I(-12,12);return{k:'Algebra',q:`Solve for x:  ${a}x ${sg(b)} ${Math.abs(b)} = ${a*x+b}`,a:x}}
+ if(k===1){const p=I(-6,6),q=I(-6,6),b=-(p+q),c=p*q;return{k:'Quadratics',q:`Find the smaller root of  x² ${b?sg(b)+' '+Math.abs(b)+'x ':''}${c?sg(c)+' '+Math.abs(c):''} = 0`,a:Math.min(p,q)}}
+ if(k===2){const a=I(2,6),n=I(2,5),b=I(-5,5);return{k:'Calculus',q:`If f(x) = ${a}x^${n}${b?(b<0?' − ':' + ')+Math.abs(b)+'x':''}, find f′(2)`,a:a*n*2**(n-1)+b}}
+ const a=I(2,20),b=I(2,9),c=I(2,9),d=I(1,30);return{k:'Arithmetic',q:`Compute:  ${a} + ${b} × ${c} − ${d}`,a:a+b*c-d}}
+function omxConfetti(){if(omxRM)return;const c=document.createElement('canvas');c.style.cssText='position:fixed;left:0;top:0;width:100%;height:100%;pointer-events:none;z-index:99;background:transparent;border:0;margin:0;border-radius:0;box-shadow:none';c.width=innerWidth;c.height=innerHeight;document.body.appendChild(c);const x=c.getContext('2d'),P=Array.from({length:90},()=>({x:Math.random()*c.width,y:-20-Math.random()*c.height*.3,vx:(Math.random()-.5)*4,vy:2+Math.random()*4,r:4+Math.random()*5,c:['#4f46e5','#e0457b','#0f9d6b','#e08a00','#38bdf8'][Math.random()*5|0],a:Math.random()*6}));let f=0;(function t(){x.clearRect(0,0,c.width,c.height);P.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.a+=.1;x.fillStyle=p.c;x.save();x.translate(p.x,p.y);x.rotate(p.a);x.fillRect(-p.r/2,-p.r/2,p.r,p.r*.6);x.restore()});if(++f<110)requestAnimationFrame(t);else c.remove()})()}
+let omxG={days:[],n:0,daily:''};try{omxG=Object.assign(omxG,JSON.parse(localStorage.getItem('omxg')||'{}'))}catch(_){}
+function omxSave(){try{localStorage.setItem('omxg',JSON.stringify(omxG))}catch(_){}}
+function omxBadge(){const b=omxq('#bdg');if(!b)return;const st=omxStreak(omxG.days);b.textContent=omxG.n?`🔥 ${st}-day streak  •  ⭐ ${omxG.n} solved  •  Level ${1+Math.floor(omxG.n/10)}`:'Solve a problem to start your streak 🔥'}
+function omxAdd(k){omxG.n+=k;const t=omxDk(new Date());if(!omxG.days.includes(t))omxG.days.push(t);omxG.days=omxG.days.slice(-90);omxSave();omxBadge()}
+omxBadge();
+// solved problems: count them and celebrate verified answers
+const omxOut=omxq('#out');if(omxOut)new MutationObserver(()=>{const t=omxOut.innerText||'';if(!t||omxOut.querySelector('.err')||/Sorry – I couldn’t read/.test(t))return;omxAdd(1);if(/✓/.test(t)&&!/✗/.test(t))omxConfetti()}).observe(omxOut,{childList:true});
+// perfect quiz score
+document.addEventListener('click',e=>{if(e.target&&e.target.id==='ck')setTimeout(()=>{const s=omxq('#sc'),m=s&&s.textContent.match(/(\d+) \/ (\d+)/);if(m&&m[1]===m[2]){omxConfetti();omxAdd(5)}},80)});
+// daily challenge (home page)
+const dq=omxq('#dq');if(dq){const day=Math.floor(Date.now()/864e5),D=omxDaily(day);dq.textContent=D.q;omxq('#dn').textContent=D.k+' • new problem every day';
+ const done=()=>{omxq('#dr').textContent='✅ Done for today – come back tomorrow for a new one!';omxq('#da').disabled=true;omxq('#dc').disabled=true};if(omxG.daily===omxDk(new Date()))done();
+ omxq('#dc').onclick=()=>{let v=omxq('#da').value.trim(),n=NaN;try{n=typeof math!=='undefined'?math.evaluate(v.replace(/−/g,'-')):parseFloat(v)}catch(_){}
+  if(typeof n==='number'&&Math.abs(n-D.a)<0.01){omxG.daily=omxDk(new Date());omxAdd(3);omxConfetti();done()}else omxq('#dr').textContent='Not quite – have another go! (tip: use the solver above to work it out)'};
+ omxq('#da').onkeydown=e=>{if(e.key==='Enter')omxq('#dc').click()}}
+if(!omxRM){
+ // floating maths symbols
+ const m=omxq('main');if(m){const box=document.createElement('div');box.className='floaters';box.setAttribute('aria-hidden','true');'∑ π ∫ √ ∞ x² ÷ ∂ θ % ≈ Δ'.split(' ').forEach((s,i)=>{const e=document.createElement('span');e.textContent=s;e.style.cssText=`left:${(i*8.3+Math.random()*4).toFixed(1)}%;font-size:${22+Math.random()*30|0}px;animation-duration:${16+Math.random()*16|0}s;animation-delay:-${Math.random()*20|0}s`;box.appendChild(e)});m.insertBefore(box,m.firstChild)}
+ // typing placeholder
+ const PH=['2x + 3 = 11','x^2 - 5x + 6 = 0','d/dx x^3 * sin(x)','integrate x^2 from 0 to 3','x + y = 10; x - y = 2','gcd 48 180','15% of 80','limit of sin(x)/x as x->0'],ta=omxq('#in');let pi=0,ci=0,dir=1;
+ if(ta)setInterval(()=>{if(ta.value||document.activeElement===ta)return;const w='Try: '+PH[pi];ci+=dir;if(ci>w.length+14)dir=-1;if(ci<0){dir=1;pi=(pi+1)%PH.length;ci=0}ta.placeholder=w.slice(0,Math.max(0,Math.min(ci,w.length)))+'▍'},65)}
+
+</script></body></html>
