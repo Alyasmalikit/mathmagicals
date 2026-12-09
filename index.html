@@ -1,6 +1,22 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>OpenMath Solver – Free Math Solver with Step-by-Step Answers</title><meta name="description" content="Free math solver with steps plus 26 calculators: algebra, trigonometry, calculus, matrices, statistics, probability, graphing and more."><meta property="og:title" content="OpenMath Solver – Free Math Solver with Step-by-Step Answers"><meta property="og:description" content="Free math solver with steps plus 26 calculators: algebra, trigonometry, calculus, matrices, statistics, probability, graphing and more."><meta property="og:type" content="website"><link rel="canonical" href="https://mathmagicals.netlify.app/">
+ <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+ <script>
+function showMath(element, text) {
+  element.textContent = text;
+  renderMathInElement(element, {
+    delimiters: [
+      {left: "$$", right: "$$", display: true},
+      {left: "$", right: "$", display: false}
+    ],
+    throwOnError: false
+  });
+}
+</script>
+
+  <title>OpenMath Solver – Free Math Solver with Step-by-Step Answers</title><meta name="description" content="Free math solver with steps plus 26 calculators: algebra, trigonometry, calculus, matrices, statistics, probability, graphing and more."><meta property="og:title" content="OpenMath Solver – Free Math Solver with Step-by-Step Answers"><meta property="og:description" content="Free math solver with steps plus 26 calculators: algebra, trigonometry, calculus, matrices, statistics, probability, graphing and more."><meta property="og:type" content="website"><link rel="canonical" href="https://mathmagicals.netlify.app/">
 <style>
 :root{--bg:#f5f6fb;--card:#fff;--ink:#1c2333;--mut:#5d6a7c;--acc:#4f46e5;--acc2:#e6e8ff;--bd:#e1e5ee;--ok:#0f9d6b;--bad:#d64545;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1020;--card:#141b2f;--ink:#e8ecf6;--mut:#98a4ba;--acc:#8c94ff;--acc2:#232a55;--bd:#252e47}}
@@ -311,5 +327,13 @@ if(!omxRM){
  // typing placeholder
  const PH=['2x + 3 = 11','x^2 - 5x + 6 = 0','d/dx x^3 * sin(x)','integrate x^2 from 0 to 3','x + y = 10; x - y = 2','gcd 48 180','15% of 80','limit of sin(x)/x as x->0'],ta=omxq('#in');let pi=0,ci=0,dir=1;
  if(ta)setInterval(()=>{if(ta.value||document.activeElement===ta)return;const w='Try: '+PH[pi];ci+=dir;if(ci>w.length+14)dir=-1;if(ci<0){dir=1;pi=(pi+1)%PH.length;ci=0}ta.placeholder=w.slice(0,Math.max(0,Math.min(ci,w.length)))+'▍'},65)}
-
-</script></body></html>
+function showMath(element, text) {
+  element.innerHTML = text;
+  renderMathInElement(element, {
+    delimiters: [
+      {left: '$$', right: '$$', display: true},
+      {left: '$', right: '$', display: false}
+    ]
+  });
+}
+ </script></body></html>
