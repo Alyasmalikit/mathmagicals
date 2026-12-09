@@ -315,5 +315,14 @@ if(!omxRM){
  // typing placeholder
  const PH=['2x + 3 = 11','x^2 - 5x + 6 = 0','d/dx x^3 * sin(x)','integrate x^2 from 0 to 3','x + y = 10; x - y = 2','gcd 48 180','15% of 80','limit of sin(x)/x as x->0'],ta=omxq('#in');let pi=0,ci=0,dir=1;
  if(ta)setInterval(()=>{if(ta.value||document.activeElement===ta)return;const w='Try: '+PH[pi];ci+=dir;if(ci>w.length+14)dir=-1;if(ci<0){dir=1;pi=(pi+1)%PH.length;ci=0}ta.placeholder=w.slice(0,Math.max(0,Math.min(ci,w.length)))+'▍'},65)}
+function showMath(element, text) {
+  element.innerHTML = text;
+  renderMathInElement(element, {
+    delimiters: [
+      {left: '$$', right: '$$', display: true},
+      {left: '$', right: '$', display: false}
+    ]
+  });
+}
 
 </script></body></html>
